@@ -1,9 +1,11 @@
+# ⚠️ 2026-12-17：旧仓每日 schedule 已停用（只保留手动 workflow_dispatch）。
+# 原因：Academy 已并入 openfinlens monorepo（apps/academy + collect-academy.yml → data 分支），
+# 旧仓每日任务属于重复采集，且因东财偶发不可达 → Yahoo 备源数值/覆盖差异，每月约 40% 失败
+# （2026-11/12 共 14/36 次红）持续发 Actions 失败邮件。最新数据由 monorepo collect-academy 维护，
+# 新地址：https://5777-wq.github.io/openfinlens/academy/ 。旧仓后续由所有者归档。
 name: collect
 
 on:
-  schedule:
-    - name: 每日 18:00 (UTC+8 凌晨 2 点)
-      cron: '0 18 * * *'
   workflow_dispatch:
 
 permissions:
